@@ -1,0 +1,5 @@
+{
+  "name": "Absence Monitor (Vanilla)",
+  "description": "A professional vanilla web application for monitoring absences with Resend API integration.",
+  "requestFramePermissions": []
+}
